@@ -1,0 +1,19 @@
+{
+  "id": "entropy_tech:compressed_yunkuang_4x",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech",
+  "key": {
+    "A": {
+      "item": "entropy_tech:compressed_yunkuang_3x"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "result": {
+    "id": "entropy_tech:compressed_yunkuang_4x"
+  }
+}

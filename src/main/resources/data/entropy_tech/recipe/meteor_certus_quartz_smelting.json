@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_certus_quartz_smelting",
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_certus_quartz"
+  },
+  "result": {
+    "id": "ae2:quartz_block",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

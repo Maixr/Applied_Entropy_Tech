@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:blaze_burner"
+    },
+    {
+      "item": "entropy_tech:meteor_abacus"
+    }
+  ],
+  "results": [
+    {
+      "id": "entropy_tech:blaze_study_room"
+    }
+  ]
+}

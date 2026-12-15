@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_aluminum_blasting",
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_aluminum"
+  },
+  "result": {
+    "id": "neoecoae:aluminum_block",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

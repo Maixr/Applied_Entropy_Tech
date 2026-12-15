@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "entropy_tech:block/blaze_burner/block"
+    }
+  }
+}

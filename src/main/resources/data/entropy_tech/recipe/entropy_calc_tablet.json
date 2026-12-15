@@ -1,0 +1,42 @@
+{
+  "id": "entropy_tech:entropy_calc_tablet",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:flint"
+    },
+    "B": {
+      "item": "minecraft:copper_trapdoor"
+    },
+    "C": {
+      "item": "minecraft:flint"
+    },
+    "D": {
+      "item": "minecraft:iron_bars"
+    },
+    "E": {
+      "item": "ae2:sky_dust"
+    },
+    "F": {
+      "item": "minecraft:iron_bars"
+    },
+    "G": {
+      "item": "minecraft:coarse_dirt"
+    },
+    "H": {
+      "item": "minecraft:coarse_dirt"
+    },
+    "I": {
+      "item": "minecraft:coarse_dirt"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:entropy_calc_tablet",
+    "count": 4
+  }
+}

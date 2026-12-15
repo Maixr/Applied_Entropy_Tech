@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_redstone",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_redstone"
+  },
+  "family": "carbon",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/redstone",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_redstone",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/redstone",
+      "count": 3
+    },
+    {
+      "item": "minecraft:redstone_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

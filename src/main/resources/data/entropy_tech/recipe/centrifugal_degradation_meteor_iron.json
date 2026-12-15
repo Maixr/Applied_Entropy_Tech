@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_iron",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_iron"
+  },
+  "family": "iron",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/iron",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/iron",
+      "count": 3
+    },
+    {
+      "item": "minecraft:iron_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

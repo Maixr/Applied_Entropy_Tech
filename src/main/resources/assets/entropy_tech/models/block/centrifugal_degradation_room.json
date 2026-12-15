@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "entropy_tech:block/centrifugal_degradation_room/front",
+    "front": "entropy_tech:block/centrifugal_degradation_room/front",
+    "back": "entropy_tech:block/centrifugal_degradation_room/back",
+    "left": "entropy_tech:block/centrifugal_degradation_room/left",
+    "right": "entropy_tech:block/centrifugal_degradation_room/right",
+    "top": "entropy_tech:block/centrifugal_degradation_room/top",
+    "bottom": "entropy_tech:block/centrifugal_degradation_room/bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#back"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#right"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#left"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bottom"
+        }
+      }
+    }
+  ]
+}

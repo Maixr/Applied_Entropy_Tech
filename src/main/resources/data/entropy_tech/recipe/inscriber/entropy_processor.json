@@ -1,0 +1,19 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "entropy_tech:pure_yunkuang"
+    },
+    "middle": {
+      "item": "minecraft:copper_ingot"
+    },
+    "bottom": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:entropy_processor",
+    "count": 1
+  }
+}

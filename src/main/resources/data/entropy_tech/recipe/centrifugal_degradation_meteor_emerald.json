@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_emerald",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_emerald"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/emerald",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_emerald",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/emerald",
+      "count": 3
+    },
+    {
+      "item": "minecraft:emerald_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

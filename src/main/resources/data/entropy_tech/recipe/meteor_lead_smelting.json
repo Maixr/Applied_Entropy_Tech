@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_lead_smelting",
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_lead"
+  },
+  "result": {
+    "id": "mekanism:block_lead",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

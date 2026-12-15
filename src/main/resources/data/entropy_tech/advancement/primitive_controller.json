@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:story/root",
+  "display": {
+    "icon": {
+      "id": "entropy_tech:primitive_controller"
+    },
+    "title": {
+      "translate": "advancements.entropy_tech.primitive_controller.title"
+    },
+    "description": {
+      "translate": "advancements.entropy_tech.primitive_controller.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crafted_controller": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "entropy_tech:primitive_controller"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crafted_controller"
+    ]
+  ]
+}

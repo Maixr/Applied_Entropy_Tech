@@ -1,0 +1,15 @@
+{
+  "id": "entropy_tech:catalyst_room_rich_meteor_ruby",
+  "type": "entropy_tech:catalyst_room",
+  "tier": "rich",
+  "order": 9,
+  "output": {
+    "id": "entropy_tech:meteor_ruby",
+    "count": 1
+  },
+  "chance": 0.15,
+  "energy": 800,
+  "time": 100,
+  "expected_bonus": 0.02,
+  "max_chance": 1
+}

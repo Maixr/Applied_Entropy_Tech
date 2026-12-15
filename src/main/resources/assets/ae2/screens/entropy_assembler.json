@@ -1,0 +1,74 @@
+{
+  "includes": [
+    "common/common.json",
+    "common/player_inventory.json",
+    "common/toolbox.json"
+  ],
+  "background": {
+    "texture": "guis/entropy_assembler.png",
+    "srcRect": [
+      0,
+      0,
+      176,
+      180
+    ]
+  },
+  "slots": {
+    "MACHINE_INPUT": {
+      "left": 40,
+      "top": 43
+    },
+    "MACHINE_OUTPUT": {
+      "left": 80,
+      "top": 24,
+      "grid": "BREAK_AFTER_3COLS"
+    },
+    "PLAYER_INVENTORY": {
+      "left": 8,
+      "bottom": 84,
+      "grid": "BREAK_AFTER_9COLS"
+    },
+    "PLAYER_HOTBAR": {
+      "left": 8,
+      "bottom": 26,
+      "grid": "HORIZONTAL"
+    }
+  },
+  "images": {
+    "progressBar": {
+      "texture": "guis/entropy_assembler_progress.png",
+      "srcRect": [
+        0,
+        0,
+        6,
+        18
+      ]
+    }
+  },
+  "widgets": {
+    "progressBar": {
+      "left": 140,
+      "top": 42
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "block.entropy_tech.entropy_assembler"
+      },
+      "position": {
+        "left": 10,
+        "top": 5
+      }
+    },
+    "player_inventory_title": {
+      "text": {
+        "translate": "container.inventory"
+      },
+      "position": {
+        "left": 8,
+        "bottom": 95
+      }
+    }
+  }
+}

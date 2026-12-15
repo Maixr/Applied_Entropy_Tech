@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_tungsten",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_tungsten"
+  },
+  "family": "iron",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/tungsten",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_tungsten",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/tungsten",
+      "count": 3
+    },
+    {
+      "item": "minecraft:tungsten_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

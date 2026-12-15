@@ -1,0 +1,15 @@
+{
+  "id": "entropy_tech:catalyst_room_rich_meteor_tungsten",
+  "type": "entropy_tech:catalyst_room",
+  "tier": "rich",
+  "order": 3,
+  "output": {
+    "id": "entropy_tech:meteor_tungsten",
+    "count": 1
+  },
+  "chance": 0.15,
+  "energy": 800,
+  "time": 100,
+  "expected_bonus": 0.02,
+  "max_chance": 1
+}

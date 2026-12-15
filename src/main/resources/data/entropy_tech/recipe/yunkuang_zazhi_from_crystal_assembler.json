@@ -1,0 +1,22 @@
+{
+  "id": "entropy_tech:yunkuang_zazhi_from_crystal_assembler",
+  "type": "extendedae:crystal_assembler",
+  "input_fluid": {
+    "amount": 100,
+    "ingredient": {
+      "fluid": "minecraft:lava"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "ae2:sky_dust"
+      }
+    }
+  ],
+  "output": {
+    "count": 4,
+    "id": "entropy_tech:yunkuang_zazhi"
+  }
+}

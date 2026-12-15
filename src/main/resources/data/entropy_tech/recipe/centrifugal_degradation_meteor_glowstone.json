@@ -1,0 +1,21 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_glowstone",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_glowstone"
+  },
+  "family": "carbon",
+  "outputs": [
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 9
+    },
+    {
+      "item": "mekanism_utilities:golden_redstone",
+      "count": 1,
+      "bonus": true
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

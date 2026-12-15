@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_osmium",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_osmium"
+  },
+  "family": "precious",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/osmium",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_osmium",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/osmium",
+      "count": 3
+    },
+    {
+      "item": "minecraft:osmium_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

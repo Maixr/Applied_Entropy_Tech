@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:story/root",
+  "display": {
+    "icon": {
+      "id": "entropy_tech:primitive_terminal"
+    },
+    "title": {
+      "translate": "advancements.entropy_tech.terminal_explosion.title"
+    },
+    "description": {
+      "translate": "advancements.entropy_tech.terminal_explosion.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

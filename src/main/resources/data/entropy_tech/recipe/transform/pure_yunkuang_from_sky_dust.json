@@ -1,0 +1,16 @@
+{
+  "type": "ae2:transform",
+  "circumstance": {
+    "type": "fluid",
+    "tag": "minecraft:water"
+  },
+  "ingredients": [
+    {
+      "item": "ae2:sky_dust"
+    }
+  ],
+  "result": {
+    "id": "entropy_tech:pure_yunkuang",
+    "count": 1
+  }
+}

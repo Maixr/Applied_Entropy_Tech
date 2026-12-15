@@ -1,0 +1,24 @@
+{
+  "id": "entropy_tech:pure_yunkuang_from_reaction_chamber",
+  "type": "advanced_ae:reaction",
+  "input_energy": 50000,
+  "input_fluid": {
+    "amount": 100,
+    "ingredient": {
+      "fluid": "minecraft:water"
+    }
+  },
+  "input_items": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "ae2:sky_dust"
+      }
+    }
+  ],
+  "output": {
+    "#": 16,
+    "#t": "ae2:i",
+    "id": "entropy_tech:pure_yunkuang"
+  }
+}

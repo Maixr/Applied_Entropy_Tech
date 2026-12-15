@@ -1,0 +1,29 @@
+{
+  "id": "entropy_tech:primitive_generator_amethyst",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech_primitive",
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "f": {
+      "item": "entropy_tech:entropy_processor"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "q": {
+      "item": "minecraft:amethyst_block"
+    }
+  },
+  "pattern": [
+    "cfc",
+    "cqc",
+    "iii"
+  ],
+  "result": {
+    "count": 1,
+    "id": "entropy_tech:primitive_generator"
+  }
+}

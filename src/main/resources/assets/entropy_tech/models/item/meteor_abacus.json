@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "entropy_tech:item/meteor_abacus"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_ruby",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_ruby"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "item": "anvilcraft:ruby",
+      "count": 1
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

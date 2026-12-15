@@ -1,0 +1,44 @@
+{
+  "id": "entropy_tech:rich_meteor_catalyst_room",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "entropy_tech:compressed_yunkuang_4x"
+    },
+    "B": {
+      "item": "entropy_tech:compressed_yunkuang_4x"
+    },
+    "C": {
+      "item": "entropy_tech:compressed_yunkuang_4x"
+    },
+    "D": {
+      "item": "entropy_tech:poor_meteor_catalyst_room"
+    },
+    "E": {
+      "item": "entropy_tech:flawed_controller"
+    },
+    "F": {
+      "item": "entropy_tech:poor_meteor_catalyst_room"
+    },
+    "G": {
+      "item": "entropy_tech:pure_yunkuang_4x"
+    },
+    "H": {
+      "item": "entropy_tech:pure_yunkuang_4x"
+    },
+    "I": {
+      "item": "entropy_tech:pure_yunkuang_4x"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:rich_meteor_catalyst_room",
+    "count": 1
+  }
+}

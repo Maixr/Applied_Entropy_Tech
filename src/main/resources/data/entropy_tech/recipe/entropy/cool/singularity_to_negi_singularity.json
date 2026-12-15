@@ -1,0 +1,17 @@
+{
+  "type": "ae2:entropy",
+  "input": {
+    "block": {
+      "id": "ae2omnicells:singularity_block"
+    }
+  },
+  "mode": "cool",
+  "output": {
+    "drops": [
+      {
+        "id": "entropy_tech:negi_singularity",
+        "count": 1
+      }
+    ]
+  }
+}

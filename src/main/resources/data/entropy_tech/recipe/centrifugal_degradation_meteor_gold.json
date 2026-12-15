@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_gold",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_gold"
+  },
+  "family": "copper",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/gold",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/gold",
+      "count": 3
+    },
+    {
+      "item": "minecraft:gold_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

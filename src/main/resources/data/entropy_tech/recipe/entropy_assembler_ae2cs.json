@@ -1,0 +1,50 @@
+{
+  "id": "entropy_tech:entropy_assembler_ae2cs",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2cs:entropy_variation_reaction_chamber"
+    },
+    "B": {
+      "item": "entropy_tech:entropy_storage_component_4k"
+    },
+    "C": {
+      "item": "ae2cs:entropy_variation_reaction_chamber"
+    },
+    "D": {
+      "item": "entropy_tech:negentropy_yunkuang"
+    },
+    "E": {
+      "item": "ae2:molecular_assembler"
+    },
+    "F": {
+      "item": "entropy_tech:negentropy_yunkuang"
+    },
+    "G": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "H": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "I": {
+      "item": "entropy_tech:negi_singularity"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:entropy_assembler",
+    "count": 1
+  },
+  "neoforge": {
+    "conditions": [
+      {
+        "type": "neoforge:mod_loaded",
+        "modid": "ae2cs"
+      }
+    ]
+  }
+}

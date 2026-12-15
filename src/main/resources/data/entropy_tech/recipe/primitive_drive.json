@@ -1,0 +1,29 @@
+{
+  "id": "entropy_tech:primitive_drive",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech_primitive",
+  "key": {
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "X": {
+      "item": "minecraft:chest"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    },
+    "P": {
+      "tag": "minecraft:trapdoors"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "XTX",
+    "PPP"
+  ],
+  "result": {
+    "id": "entropy_tech:primitive_drive",
+    "count": 1
+  }
+}

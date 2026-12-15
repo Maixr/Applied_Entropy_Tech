@@ -1,0 +1,19 @@
+{
+  "type": "ae2lt:crystal_catalyzer",
+  "catalyst": {
+    "item": "entropy_tech:living_yunkuang"
+  },
+  "catalystCount": 1,
+  "inputFluid": {
+    "tag": "c:milk",
+    "amount": 250
+  },
+  "output": {
+    "id": "ae2:sky_dust",
+    "count": 4
+  },
+  "energyPerCycle": 100000,
+  "lightningCost": 1,
+  "lightningTier": "high_voltage",
+  "mode": "dust"
+}

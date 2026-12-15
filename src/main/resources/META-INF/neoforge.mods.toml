@@ -1,0 +1,81 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''
+${mod_description}
+'''
+
+# mixin 配置：只在这里声明一次（不要再往 MANIFEST 里写 MixinConfigs，避免重复注册）。
+[[mixins]]
+config="entropy_tech.mixins.json"
+# 可选依赖 ExtendedAE 的 mixin：单独一个配置，ExtendedAE 不在时 required=false 不会崩
+[[mixins]]
+config="entropy_tech_extendedae.mixins.json"
+
+# ---------------------------------------------------------------- 必需前置
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ae2"
+    type="required"
+    versionRange="[19.2.18,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ae2addonlib"
+    type="required"
+    versionRange="[1.0.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="thunderbolt"
+    type="required"
+    versionRange="[2.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# GuideME 提供游戏内指南（长按 G）。已在整合包内（AE2 自身也依赖它）。
+[[dependencies.${mod_id}]]
+    modId="guideme"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# ---------------------------------------------------------------- 可选兼容
+# 「俺寻思能发电机」中心的材料：装了 dreammod 用梦晶块，否则用紫水晶块。
+# 两条配方分别带 neoforge:item_exists 条件，互为补集，任何环境下恰好命中一条。
+# 这里声明为 optional 只为记录意图，缺失时不影响加载。
+[[dependencies.${mod_id}]]
+    modId="dreammod"
+    type="optional"
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,19 @@
+{
+  "id": "entropy_tech:yunkuang_zazhi_from_mixing",
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "minecraft:lava"
+    },
+    {
+      "item": "ae2:sky_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "entropy_tech:yunkuang_zazhi"
+    }
+  ]
+}

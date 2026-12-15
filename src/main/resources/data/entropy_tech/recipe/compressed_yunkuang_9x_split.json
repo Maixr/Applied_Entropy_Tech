@@ -1,0 +1,15 @@
+{
+  "id": "entropy_tech:compressed_yunkuang_9x_split",
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "entropy_tech",
+  "ingredients": [
+    {
+      "item": "entropy_tech:compressed_yunkuang_9x"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "entropy_tech:compressed_yunkuang_8x"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "entropy_tech:primitive_controller",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech_primitive",
+  "key": {
+    "a": {
+      "item": "minecraft:redstone"
+    },
+    "b": {
+      "item": "entropy_tech:entropy_processor"
+    },
+    "c": {
+      "item": "ae2:smooth_sky_stone_block"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bbb",
+    "ccc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "entropy_tech:primitive_controller"
+  }
+}

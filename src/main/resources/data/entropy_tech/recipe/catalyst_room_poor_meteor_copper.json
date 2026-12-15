@@ -1,0 +1,15 @@
+{
+  "id": "entropy_tech:catalyst_room_poor_meteor_copper",
+  "type": "entropy_tech:catalyst_room",
+  "tier": "poor",
+  "order": 1,
+  "output": {
+    "id": "entropy_tech:meteor_copper",
+    "count": 1
+  },
+  "chance": 0.15,
+  "energy": 100,
+  "time": 100,
+  "expected_bonus": 0.02,
+  "max_chance": 1
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "common/common.json",
+    "common/player_inventory.json"
+  ],
+  "background": {
+    "texture": "entropy_tech:textures/gui/entropy_poor_delivery_room.png",
+    "textureWidth": 256,
+    "textureHeight": 256,
+    "srcRect": [
+      0,
+      0,
+      176,
+      180
+    ]
+  },
+  "widgets": {
+    "verticalToolbar": {
+      "left": 1,
+      "top": 1
+    },
+    "upgrades": {
+      "right": 2,
+      "top": 0
+    },
+    "progressBar": {
+      "left": 90,
+      "top": 28
+    },
+    "fluidTank": {
+      "left": 23,
+      "top": 24
+    }
+  },
+  "images": {
+    "progressBar": {
+      "texture": "guis/entropy_assembler_progress.png",
+      "srcRect": [
+        0,
+        0,
+        6,
+        18
+      ]
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "block.entropy_tech.poor_meteor_catalyst_room"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    }
+  }
+}

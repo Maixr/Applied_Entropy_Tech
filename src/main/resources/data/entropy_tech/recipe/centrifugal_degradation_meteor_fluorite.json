@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_fluorite",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_fluorite"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/fluorite",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_fluorite",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/fluorite",
+      "count": 3
+    },
+    {
+      "item": "minecraft:fluorite_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

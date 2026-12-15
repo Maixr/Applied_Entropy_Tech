@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_lead_blasting",
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_lead"
+  },
+  "result": {
+    "id": "mekanism:block_lead",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

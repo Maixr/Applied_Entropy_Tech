@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_lead",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_lead"
+  },
+  "family": "iron",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/lead",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_lead",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/lead",
+      "count": 3
+    },
+    {
+      "item": "minecraft:lead_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

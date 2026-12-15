@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_glowstone_blasting",
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_glowstone"
+  },
+  "result": {
+    "id": "minecraft:glowstone",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

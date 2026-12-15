@@ -1,0 +1,27 @@
+# Gradle build outputs
+.gradle/
+build/
+bin/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Test/runtime working directory (large 3rd-party mod pack, 2GB+)
+run/
+
+# Local agent workspace
+.agents/
+
+# Third-party compileOnly jars are not redistributed in the repo (see libs/README.md)
+libs/*.jar
+
+# Scratch/dev artifacts in repo root
+gt_*.txt
+gt_*.exit
+tasks_out.txt
+/*.png
+
+# generated caches
+src/generated/resources/.cache/

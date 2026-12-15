@@ -1,0 +1,17 @@
+{
+  "type": "ae2:entropy",
+  "input": {
+    "block": {
+      "id": "entropy_tech:pure_yunkuang_6x"
+    }
+  },
+  "mode": "cool",
+  "output": {
+    "drops": [
+      {
+        "id": "entropy_tech:negentropy_yunkuang",
+        "count": 1
+      }
+    ]
+  }
+}

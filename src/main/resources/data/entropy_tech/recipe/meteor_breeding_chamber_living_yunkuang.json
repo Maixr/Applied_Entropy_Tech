@@ -1,0 +1,25 @@
+{
+  "id": "entropy_tech:meteor_breeding_chamber_living_yunkuang",
+  "type": "entropy_tech:meteor_breeding_chamber",
+  "input": {
+    "item": "ae2:sky_dust"
+  },
+  "catalyst": {
+    "item": "entropy_tech:living_yunkuang"
+  },
+  "output": {
+    "id": "entropy_tech:living_yunkuang",
+    "count": 1
+  },
+  "rules": {
+    "min_chance": 0.25,
+    "linear_start": 10,
+    "linear_end": 64,
+    "max_chance": 1,
+    "parallel_threshold": 64,
+    "parallel_exponent": 3,
+    "parallel_max": 64
+  },
+  "energy": 100,
+  "time": 100
+}

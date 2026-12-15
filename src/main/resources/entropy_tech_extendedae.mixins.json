@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "com.maixr.entropytech.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SmartAnnihilationPlaneSkyDustMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

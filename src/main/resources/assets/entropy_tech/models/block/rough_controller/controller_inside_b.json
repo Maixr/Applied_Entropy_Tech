@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "entropy_tech:block/rough_controller/controller_inside_b"
+  }
+}

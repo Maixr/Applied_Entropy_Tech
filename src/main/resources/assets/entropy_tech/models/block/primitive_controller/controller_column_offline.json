@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "side": "entropy_tech:block/primitive_controller/controller_column",
+    "end": "entropy_tech:block/primitive_controller/controller"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "credit": "AE2 Entropy Tech",
+  "parent": "block/block",
+  "textures": {
+    "5": "entropy_tech:block/rough_crafting_terminal/generics/back",
+    "6": "entropy_tech:block/rough_crafting_terminal/generics/front",
+    "front": "entropy_tech:block/rough_crafting_terminal/front",
+    "side": "entropy_tech:block/rough_crafting_terminal/generics/side",
+    "top": "entropy_tech:block/rough_crafting_terminal/generics/top",
+    "bottom": "entropy_tech:block/rough_crafting_terminal/generics/bottom",
+    "particle": "entropy_tech:block/rough_crafting_terminal/generics/side"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#5",
+          "cullface": "south"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side",
+          "cullface": "west"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#top",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bottom",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

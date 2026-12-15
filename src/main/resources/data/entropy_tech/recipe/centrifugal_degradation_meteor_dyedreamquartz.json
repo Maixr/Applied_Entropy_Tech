@@ -1,0 +1,21 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_dyedreamquartz",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_dyedreamquartz"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "item": "pasterdream:dyedreamquartz",
+      "count": 5
+    },
+    {
+      "item": "minecraft:quartz",
+      "count": 1,
+      "bonus": true
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

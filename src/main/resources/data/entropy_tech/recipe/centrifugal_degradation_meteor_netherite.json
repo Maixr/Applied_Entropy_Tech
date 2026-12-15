@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_netherite",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_netherite"
+  },
+  "family": "carbon",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/netherite",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_netherite",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/netherite",
+      "count": 3
+    },
+    {
+      "item": "minecraft:netherite_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

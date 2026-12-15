@@ -1,0 +1,34 @@
+{
+  "id": "entropy_tech:pure_yunkuang_from_data_reassembler",
+  "type": "data_energistics:data_reassembler",
+  "inputs": {
+    "items": [
+      {
+        "item": "ae2:sky_dust",
+        "count": 1
+      }
+    ],
+    "fluids": [
+      {
+        "fluid": "minecraft:water",
+        "amount": 100
+      }
+    ]
+  },
+  "outputs": {
+    "items": [
+      {
+        "id": "entropy_tech:pure_yunkuang",
+        "count": 99
+      },
+      {
+        "id": "entropy_tech:pure_yunkuang",
+        "count": 99
+      },
+      {
+        "id": "entropy_tech:pure_yunkuang",
+        "count": 58
+      }
+    ]
+  }
+}

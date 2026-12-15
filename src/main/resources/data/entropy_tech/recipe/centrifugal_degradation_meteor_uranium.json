@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_uranium",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_uranium"
+  },
+  "family": "radioactive",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/uranium",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_uranium",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/uranium",
+      "count": 3
+    },
+    {
+      "item": "minecraft:uranium_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

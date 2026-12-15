@@ -1,0 +1,16 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_windrunner_crystal",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_windrunner_crystal"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "item": "pasterdream:windrunner_crystal",
+      "count": 1
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

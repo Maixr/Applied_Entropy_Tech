@@ -1,0 +1,35 @@
+{
+  "id": "entropy_tech:primitive_generator",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech_primitive",
+  "key": {
+    "c": {
+      "tag": "c:ingots/copper"
+    },
+    "f": {
+      "item": "entropy_tech:entropy_processor"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "q": {
+      "item": "dreammod:dream_crystal_block"
+    }
+  },
+  "pattern": [
+    "cfc",
+    "cqc",
+    "iii"
+  ],
+  "result": {
+    "count": 1,
+    "id": "entropy_tech:primitive_generator"
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "dreammod:dream_crystal_block"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_diamond",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_diamond"
+  },
+  "family": "gem",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/diamond",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_diamond",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/diamond",
+      "count": 3
+    },
+    {
+      "item": "minecraft:diamond_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

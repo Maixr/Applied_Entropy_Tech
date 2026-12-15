@@ -1,0 +1,151 @@
+// ============================================================
+//  AE2 Entropy Tech —— 1.21.1 NeoForge / NeoGradle userdev 7.1.36
+//  本工程独立，不共享任何源文件。
+//
+//  构建铁律：
+//   1) 本机 maven.neoforged.net 不可达 —— 探测本地 maven 镜像，挂上后摘掉官方仓库；
+//   2) 一切前置（ae2 / ae2addonlib / thunderbolt / create）只用 compileOnly，
+//      绝不允许进产物（验收：jar 内不得出现 appeng/ com/simibubi/ com/moakiee/ net/pedroksl/）。
+// ============================================================
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev' version '7.1.36'
+}
+
+tasks.named('wrapper', Wrapper).configure {
+    distributionType = Wrapper.DistributionType.BIN
+}
+
+version = "${mod_version}-neoforge+mc${minecraft_version}"
+group = mod_group_id
+
+base {
+    archivesName = 'entropy_tech'
+}
+
+sourceSets.main.resources {
+    srcDir('src/generated/resources')
+    exclude('**/*.bbmodel')
+    exclude('src/generated/**/.cache')
+}
+
+// ---------------------------------------------------------------- 本地 maven 镜像
+// 候选顺序：D:\mod creater\mods\skilled craftsmaid\_maven 优先，其次本工程同级 ../_maven。
+// 命中即挂 LocalMirror 并移除 maven.neoforged.net（否则 --offline 也解析不到 userdev）。
+def localMirror = [
+        project.file('../skilled craftsmaid/_maven'),
+        project.file('../_maven'),
+].find { it.isDirectory() }
+
+repositories {
+    if (localMirror != null) {
+        maven {
+            name = 'LocalMirror'
+            url = localMirror.toURI()
+        }
+    }
+    mavenCentral()
+    maven {
+        name = 'NeoForged'
+        url = 'https://maven.neoforged.net/releases'
+    }
+    maven {
+        name = 'FabricMC'
+        url = 'https://maven.fabricmc.net/'
+    }
+    maven {
+        name = 'MinecraftLibraries'
+        url = 'https://libraries.minecraft.net/'
+    }
+}
+
+if (localMirror != null || project.hasProperty('removeNeoForgedRepo')) {
+    repositories.removeAll {
+        it instanceof MavenArtifactRepository && it.url.toString().contains('neoforged.net')
+    }
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+runs {
+    configureEach {
+        systemProperty 'forge.logging.markers', 'REGISTRIES'
+        systemProperty 'forge.logging.console.level', 'debug'
+        // 必须放在 configureEach：GameTestHooks.getEnabledNamespaces() 只读这个系统属性，
+        // 且【只有列在这里的命名空间】才允许注册/运行 GameTest。
+        // 之前只写在 client/server 上 -> runGameTestServer 命名空间为空集
+        // （日志 'Enabled Gametest Namespaces: []'）-> 我们的测试一个都不跑，
+        // 而 AE2/Create 自带测试照跑 -> '70 tests passed' 的假绿。
+        systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        workingDirectory project.layout.projectDirectory.dir('run').dir(name)
+        modSource project.sourceSets.main
+    }
+
+    client {
+    }
+
+    server {
+        argument '--nogui'
+    }
+
+    data {
+        arguments.addAll '--mod', project.mod_id, '--all',
+                '--output', file('src/generated/resources/').getAbsolutePath(),
+                '--existing', file('src/main/resources/').getAbsolutePath()
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+
+    // ---------------------------------------------------------------- 前置依赖
+    // libs/ 下四个 jar：appliedenergistics2-19.2.18 / AE2AddonLib-1.0.3-1.21.1 /
+    //                  thunderbolt-2.0.0 / create-1.21.1-6.0.10
+    // 仅编译期可见，运行时由游戏实例提供真实 mod。绝不打进产物。
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+    // Jade（信息显示）：只用于编译期，运行期由游戏实例里的 Jade 提供真实实现。
+    // 注：上面的 fileTree 已把 libs/ 下所有 jar 都算进 compileOnly；这一行是显式声明，
+    // 让「本模组对 Jade 的编译期依赖」在构建脚本里一眼可见。
+    compileOnly files('libs/Jade-1.21.1-NeoForge-15.10.6.jar')
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/neoforge.mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'   : mod_id,
+                'Specification-Vendor'  : mod_authors,
+                'Specification-Version' : '1',
+                'Implementation-Title'  : project.name,
+                'Implementation-Version': project.jar.archiveVersion,
+                'Implementation-Vendor' : mod_authors
+        ])
+    }
+}

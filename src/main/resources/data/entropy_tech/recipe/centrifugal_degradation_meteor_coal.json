@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_coal",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_coal"
+  },
+  "family": "carbon",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/coal",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_coal",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/coal",
+      "count": 3
+    },
+    {
+      "item": "minecraft:coal_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

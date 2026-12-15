@@ -1,0 +1,17 @@
+{
+  "id": "entropy_tech:yunkuang_zazhi_from_shapeless",
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "entropy_tech",
+  "ingredients": [
+    {
+      "item": "ae2:sky_dust"
+    },
+    {
+      "item": "minecraft:magma_block"
+    }
+  ],
+  "result": {
+    "id": "entropy_tech:yunkuang_zazhi"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_zinc",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_zinc"
+  },
+  "family": "copper",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/zinc",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_zinc",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/zinc",
+      "count": 3
+    },
+    {
+      "item": "minecraft:zinc_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

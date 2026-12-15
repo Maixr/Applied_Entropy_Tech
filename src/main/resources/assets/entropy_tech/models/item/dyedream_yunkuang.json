@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "entropy_tech:item/dyedream_yunkuang"
+  }
+}

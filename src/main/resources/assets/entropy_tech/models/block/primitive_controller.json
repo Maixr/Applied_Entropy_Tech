@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "entropy_tech:block/primitive_controller"
+  }
+}

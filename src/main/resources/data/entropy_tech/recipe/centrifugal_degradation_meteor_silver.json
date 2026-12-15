@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_silver",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_silver"
+  },
+  "family": "precious",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/silver",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_silver",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/silver",
+      "count": 3
+    },
+    {
+      "item": "minecraft:silver_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

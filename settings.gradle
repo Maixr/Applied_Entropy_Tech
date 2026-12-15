@@ -1,0 +1,27 @@
+// 本机 maven.neoforged.net 不可达：优先挂本地镜像并把官方插件仓库摘掉，
+// 这样 gradlew --offline 也能解析 NeoGradle userdev 插件与其全部依赖。
+pluginManagement {
+    def mirrorCandidates = [
+            new File(settingsDir, '../skilled craftsmaid/_maven'),
+            new File(settingsDir, '../_maven'),
+    ]
+    def localMirror = mirrorCandidates.find { it.isDirectory() }
+
+    repositories {
+        if (localMirror != null) {
+            maven {
+                name = 'LocalMirror'
+                url = localMirror.getCanonicalFile().toURI()
+            }
+        } else {
+            gradlePluginPortal()
+            maven { url = 'https://maven.neoforged.net/releases' }
+        }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'EntropyTech-1.21.1'

@@ -1,0 +1,26 @@
+{
+  "id": "entropy_tech:meteor_abacus",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech",
+  "pattern": [
+    "SSS",
+    "APA",
+    "PAP"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "A": {
+      "item": "entropy_tech:yunkuang_zazhi"
+    },
+    "P": {
+      "item": "entropy_tech:pure_yunkuang"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:meteor_abacus",
+    "count": 1
+  }
+}

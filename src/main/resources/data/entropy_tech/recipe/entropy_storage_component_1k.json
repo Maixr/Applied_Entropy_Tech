@@ -1,0 +1,42 @@
+{
+  "id": "entropy_tech:entropy_storage_component_1k",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "B": {
+      "item": "advanced_ae:quantum_processor"
+    },
+    "C": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "D": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "E": {
+      "item": "ae2omnicells:quantum_omni_cell_component_1m"
+    },
+    "F": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "G": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "H": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "I": {
+      "item": "ae2cs:quantum_crystal_dust"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:entropy_storage_component_1k",
+    "count": 1
+  }
+}

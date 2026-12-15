@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.maixr.entropytech.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CraftingCPUMenuStudyRoomMixin",
+    "PathingServiceMixin",
+    "PrimitiveControllerGridNodeMixin",
+    "PrimitiveControllerPowerMixin",
+    "TerminalMenuCloseMixin",
+    "AnnihilationPlaneSkyDustMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

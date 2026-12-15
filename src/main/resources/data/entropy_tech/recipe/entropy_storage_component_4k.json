@@ -1,0 +1,42 @@
+{
+  "id": "entropy_tech:entropy_storage_component_4k",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "B": {
+      "item": "entropy_tech:finale_yunkuang"
+    },
+    "C": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "D": {
+      "item": "entropy_tech:entropy_storage_component_1k"
+    },
+    "E": {
+      "item": "entropy_tech:negi_singularity"
+    },
+    "F": {
+      "item": "entropy_tech:entropy_storage_component_1k"
+    },
+    "G": {
+      "item": "ae2cs:quantum_crystal_dust"
+    },
+    "H": {
+      "item": "entropy_tech:entropy_storage_component_1k"
+    },
+    "I": {
+      "item": "ae2cs:quantum_crystal_dust"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:entropy_storage_component_4k",
+    "count": 1
+  }
+}

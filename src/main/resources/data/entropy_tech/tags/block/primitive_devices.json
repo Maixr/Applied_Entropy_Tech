@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "entropy_tech:primitive_controller",
+    "entropy_tech:primitive_drive",
+    "entropy_tech:primitive_terminal",
+    "entropy_tech:primitive_generator",
+    "entropy_tech:rough_drive",
+    "entropy_tech:flawed_drive",
+    "entropy_tech:simple_drive",
+    "entropy_tech:rough_controller",
+    "entropy_tech:flawed_controller",
+    "entropy_tech:simple_controller"
+  ]
+}

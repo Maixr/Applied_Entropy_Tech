@@ -1,0 +1,28 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_meteor_nickel",
+  "type": "entropy_tech:centrifugal_degradation",
+  "input": {
+    "item": "entropy_tech:meteor_nickel"
+  },
+  "family": "iron",
+  "outputs": [
+    {
+      "tag_id": "c:raw_materials/nickel",
+      "count": 3
+    },
+    {
+      "item": "minecraft:raw_nickel",
+      "count": 3
+    },
+    {
+      "tag_id": "c:storage_blocks/nickel",
+      "count": 3
+    },
+    {
+      "item": "minecraft:nickel_block",
+      "count": 3
+    }
+  ],
+  "energy": 500,
+  "time": 100
+}

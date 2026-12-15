@@ -1,0 +1,44 @@
+{
+  "id": "entropy_tech:centrifugal_degradation_room",
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "entropy_tech",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:logic_processor"
+    },
+    "B": {
+      "item": "ae2:crystal_resonance_generator"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    },
+    "D": {
+      "item": "ae2:quantum_link"
+    },
+    "E": {
+      "item": "ae2:tiny_tnt"
+    },
+    "F": {
+      "item": "ae2:quantum_link"
+    },
+    "G": {
+      "item": "ae2:matter_ball"
+    },
+    "H": {
+      "item": "ae2:interface"
+    },
+    "I": {
+      "item": "ae2:matter_ball"
+    }
+  },
+  "result": {
+    "id": "entropy_tech:centrifugal_degradation_room",
+    "count": 1
+  }
+}

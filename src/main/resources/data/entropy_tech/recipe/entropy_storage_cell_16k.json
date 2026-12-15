@@ -1,0 +1,16 @@
+{
+  "id": "entropy_tech:entropy_storage_cell_16k",
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "entropy_tech:entropy_storage_component_16k"
+    },
+    {
+      "item": "entropy_tech:entropy_storage_housing"
+    }
+  ],
+  "result": {
+    "id": "entropy_tech:entropy_storage_cell_16k",
+    "count": 1
+  }
+}

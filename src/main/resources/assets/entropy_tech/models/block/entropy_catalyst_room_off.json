@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "entropy_tech:block/entropy_catalyst_room/front_off",
+    "front": "entropy_tech:block/entropy_catalyst_room/front_off",
+    "back": "entropy_tech:block/entropy_catalyst_room/back",
+    "left": "entropy_tech:block/entropy_catalyst_room/left_off",
+    "right": "entropy_tech:block/entropy_catalyst_room/right_off",
+    "top": "entropy_tech:block/entropy_catalyst_room/top_off",
+    "bottom": "entropy_tech:block/entropy_catalyst_room/bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#front"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#back"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#right"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#left"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#top"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#bottom"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "common/common.json",
+    "common/player_inventory.json"
+  ],
+  "background": {
+    "texture": "guis/entropy_assembler.png",
+    "srcRect": [
+      0,
+      0,
+      176,
+      180
+    ]
+  },
+  "slots": {
+    "STORAGE_CELL": {
+      "left": 52,
+      "top": 31,
+      "grid": "HORIZONTAL"
+    }
+  },
+  "widgets": {
+    "openPriority": {
+      "left": 146,
+      "top": -19,
+      "width": 20,
+      "height": 20
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "block.entropy_tech.rough_drive"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    }
+  }
+}

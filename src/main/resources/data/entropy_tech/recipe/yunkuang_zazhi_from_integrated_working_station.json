@@ -1,0 +1,19 @@
+{
+  "id": "entropy_tech:yunkuang_zazhi_from_integrated_working_station",
+  "type": "neoecoae:integrated_working_station",
+  "energy": 200000,
+  "inputFluid": {
+    "amount": 100,
+    "tag": "minecraft:lava"
+  },
+  "inputItems": [
+    {
+      "count": 1,
+      "item": "ae2:sky_dust"
+    }
+  ],
+  "itemOutput": {
+    "count": 64,
+    "id": "entropy_tech:yunkuang_zazhi"
+  }
+}

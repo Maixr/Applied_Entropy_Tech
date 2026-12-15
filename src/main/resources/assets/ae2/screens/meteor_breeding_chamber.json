@@ -1,0 +1,55 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "common/common.json",
+    "common/player_inventory.json",
+    "common/toolbox.json"
+  ],
+  "background": {
+    "texture": "entropy_tech:textures/gui/entropy_air_born_room.png",
+    "textureWidth": 256,
+    "textureHeight": 256,
+    "srcRect": [
+      0,
+      0,
+      176,
+      180
+    ]
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "block.entropy_tech.meteor_breeding_chamber"
+      },
+      "position": {
+        "left": 8,
+        "top": 6
+      }
+    }
+  },
+  "widgets": {
+    "verticalToolbar": {
+      "left": 1,
+      "top": 1
+    },
+    "upgrades": {
+      "right": 2,
+      "top": 0
+    },
+    "progressBar": {
+      "left": 125,
+      "top": 45
+    }
+  },
+  "images": {
+    "progressBar": {
+      "texture": "guis/entropy_assembler_progress.png",
+      "srcRect": [
+        0,
+        0,
+        6,
+        18
+      ]
+    }
+  }
+}

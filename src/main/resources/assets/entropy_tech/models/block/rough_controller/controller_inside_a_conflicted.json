@@ -1,0 +1,7 @@
+{
+  "parent": "entropy_tech:block/rough_controller/controller_block_lights",
+  "textures": {
+    "block": "entropy_tech:block/rough_controller/controller_inside_a_powered",
+    "lights": "entropy_tech:block/rough_controller/controller_conflict"
+  }
+}

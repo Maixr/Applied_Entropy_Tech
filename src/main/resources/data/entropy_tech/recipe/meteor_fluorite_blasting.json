@@ -1,0 +1,14 @@
+{
+  "id": "entropy_tech:meteor_fluorite_blasting",
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "entropy_tech:meteor_fluorite"
+  },
+  "result": {
+    "id": "mekanism:block_fluorite",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

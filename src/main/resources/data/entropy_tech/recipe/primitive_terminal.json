@@ -1,0 +1,45 @@
+{
+  "id": "entropy_tech:primitive_terminal",
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "entropy_tech_primitive",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "anvilcraft"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:copper_block"
+    },
+    {
+      "item": "minecraft:copper_block"
+    },
+    {
+      "item": "minecraft:copper_block"
+    },
+    {
+      "item": "minecraft:crafting_table"
+    },
+    {
+      "item": "entropy_tech:primitive_controller"
+    },
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "item": "anvilcraft:flint_block"
+    },
+    {
+      "item": "anvilcraft:flint_block"
+    },
+    {
+      "item": "anvilcraft:flint_block"
+    }
+  ],
+  "result": {
+    "id": "entropy_tech:primitive_terminal",
+    "count": 1
+  }
+}
